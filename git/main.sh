@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 
 # Set this param to 1 if you wanna skip merge conflicts, set 0 if you wanna resolve it manually
 force=${1:-1}

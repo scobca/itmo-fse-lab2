@@ -8,6 +8,7 @@ cd "$REPO_DIR" || exit 1
 
 # Initialize git repo
 git init
+git config core.hooksPath ../hooks
 
 # Set new user for feature actions
 bash ../set-user.sh "User1"
