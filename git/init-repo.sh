@@ -16,3 +16,5 @@ bash ../set-user.sh "User1"
 cp -r ../../output/commit0/* .
 git add .
 git commit -m "r0: Initial commit" --no-gpg-sign
+
+bash ../main.sh
